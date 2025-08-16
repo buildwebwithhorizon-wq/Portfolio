@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IronCore Fitness - Redefine Your Strength</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0e0e0e;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+      height: 50vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+    nav {
+      background: #111;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    section {
+      margin-bottom: 60px;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #444;
+      padding-bottom: 5px;
+      display: inline-block;
+    }
+    .features, .trainers, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    .pricing-table {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .price-box {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      text-align: center;
+    }
+    footer {
+      background: #111;
+      padding: 30px;
+      text-align: center;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+
+    <h1>IronCore Fitness</h1>
+    <p>Redefine Your Strength</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>About IronCore</h2>
+      <p>
+        IronCore is not just a gym — it's a lifestyle. Our mission is to empower every individual with the strength, discipline, and energy they need to transform their life. With world-class trainers and top-tier equipment, we’re here to push your limits.
+      </p>
+    </section>
+
+    <section id="services">
+      <h2>What We Offer</h2>
+      <div class="features">
+        <div class="card">
+          <img src="data:image/jpeg;base64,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" alt="Strength Training">
+          <h3>Strength Training</h3>
+          <p>Build serious muscle with our advanced lifting zones and customized plans.</p>
+        </div>
+        <div class="card">
+          <img src="https://5.imimg.com/data5/EQ/YI/MY-7890465/cardio-studio-services-500x500.png" alt="Cardio Zone">
+          <h3>Cardio Zone</h3>
+          <p>Push your stamina and stay heart-healthy with top-class machines.</p>
+        </div>
+        <div class="card">
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/e5/43/5d/ra-bamboo-shala.jpg?w=900&h=500&s=1" alt="Yoga Studio">
+          <h3>Yoga Studio</h3>
+          <p>Find your peace and balance through guided sessions in a tranquil space.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="trainers">
+      <h2>Meet Our Trainers</h2>
+      <div class="trainers">
+        <div class="card">
+          <img src="https://venketfitness.com/assets/VEN06242-min-2048x1365-CZSgI9qf.jpg" alt="Trainer 1">
+          <h3>Ravi Sharma</h3>
+          <p>Certified fitness expert with 10+ years of experience in weight training and transformations.</p>
+        </div>
+        <div class="card">
+          <img src="https://t3.ftcdn.net/jpg/05/62/09/28/360_F_562092860_mWJBNRqTg4rarfoJaSdkaLlfy1dkrP33.jpg" alt="Trainer 2">
+          <h3>Priya Nair</h3>
+          <p>Yoga & flexibility coach helping hundreds reconnect mind & body through movement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3FEvaMdVrzklR-DfJ4VXde9Y1U3lgTeYJcA&s" alt="Gym Floor"></div>
+        <div class="card"><img src="https://content.jdmagicbox.com/comp/howrah/r6/9999pxx33.xx33.180102000455.a4r6/catalogue/syndicate-gym-equipment-manufacturer-in-howrah-paniara-howrah-gyms-025vcbmwes.jpg" alt="Equipment"></div>
+        <div class="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9JMkk7PuCSdjnPeC6oDVA3BM9_L_vvHVlQ&s" alt="Locker Room"></div>
+        <div class="card"><img src="https://t4.ftcdn.net/jpg/04/39/39/61/360_F_439396123_4R1iV6E1ILO6l603mv3M496AMVnDz2ct.jpg" alt="Reception"></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing Plans</h2>
+      <div class="pricing-table">
+        <div class="price-box">
+          <h3>Monthly</h3>
+          <p><strong>₹1,499</strong></p>
+          <p>Unlimited Access</p>
+        </div>
+        <div class="price-box">
+          <h3>Quarterly</h3>
+          <p><strong>₹3,999</strong></p>
+          <p>Priority Support</p>
+        </div>
+        <div class="price-box">
+          <h3>Yearly</h3>
+          <p><strong>₹11,999</strong></p>
+          <p>Free T-Shirt + Nutrition Plan</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>📞 9876543210<br>📧 support@ironcorefit.in<br>📍 123 Fitness Street, Flex City</p>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 IronCore Fitness. Designed by HorizonWeb.
+  </footer>
+</body>
+</html>
